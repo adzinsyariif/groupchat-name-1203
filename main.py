@@ -1,6 +1,6 @@
 import os
 
-ENTRY = 'Pairwise & Suffering'
+ENTRY = 'You Score, I Cope'
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
