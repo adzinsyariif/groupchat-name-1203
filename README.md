@@ -1,0 +1,3 @@
+[![b](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![r](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/adzinsyariif/groupchat-name-1203/rank.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![w](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/adzinsyariif/groupchat-name-1203/reward.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
